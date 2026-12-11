@@ -1,0 +1,5 @@
+For the database:
+- users, media (movies, games, albums, etc), reviews.
+	- users holds user data
+	- media holds info about the media
+	- reviews hold all reviews, and has user keys / media keys for reference. Can then be requested by all, movie, user, etc.
